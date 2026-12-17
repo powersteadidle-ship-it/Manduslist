@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin — The List</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="admin-shell">
+    <a class="back-link" href="index.html">← back to the list</a>
+
+    <div class="admin-card" id="login-card">
+      <h1>Admin</h1>
+      <p class="hint">Enter the admin password to manage the board.</p>
+      <input type="password" id="password-input" placeholder="Password" />
+      <div class="admin-error" id="password-error">That's not it — try again.</div>
+      <button class="primary" id="login-btn">Unlock admin</button>
+    </div>
+
+    <div class="admin-card" id="controls-card" style="display:none;">
+      <h1>Board controls</h1>
+      <p class="hint">Changes here apply to everyone using the list.</p>
+
+      <div class="lock-toggle-row">
+        <div class="lock-toggle-label">
+          Lock the list
+          <span>Stops everyone else from adding or checking items</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="lock-switch" />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="admin-actions">
+        <button class="secondary" id="clear-checked-admin-btn">Clear checked items</button>
+        <button class="secondary" id="clear-all-admin-btn">Clear entire list</button>
+      </div>
+
+      <div class="schedule-section">
+        <div class="label-row">Schedule a lock</div>
+        <div class="tz-note">Time is Belgium time (Europe/Brussels). Triggers next time someone has the list open at or after this moment.</div>
+
+        <div class="schedule-active" id="schedule-active">
+          <span id="schedule-active-text"></span>
+          <button id="cancel-schedule-btn">Cancel</button>
+        </div>
+
+        <input type="datetime-local" id="schedule-input" />
+        <button class="secondary" id="set-schedule-btn">Schedule lock</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+<title>The List</title>
+<link rel="stylesheet" href="style.css" />
+<meta name="theme-color" content="#f4f6f5" />
+<link rel="apple-touch-icon" href="assets/icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="The List" />
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="strike-gradient" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#3cf0a0" />
+        <stop offset="100%" stop-color="#2fd8ff" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div class="app-shell">
+    <header class="board-header">
+      <div>
+        <h1 class="board-title">The Manduslist</h1>
+        <div class="board-subtitle">shared shopping list</div>
+        <div class="board-count" id="board-count"></div>
+      </div>
+      <a class="admin-pin-link" href="admin.html">Admin</a>
+    </header>
+
+    <div class="locked-banner" id="locked-banner">🔒 The list is locked right now — no changes until it's unlocked.</div>
+    <div class="scheduled-banner" id="scheduled-banner"></div>
+
+    <div id="board"></div>
+    <button class="clear-checked-btn" id="clear-checked-btn" style="display:none;">Clear checked items</button>
+  </div>
+
+  <div class="undo-toast" id="undo-toast"></div>
+
+  <div class="add-bar-wrap">
+    <div class="suggestions" id="suggestions"></div>
+    <div class="add-bar">
+      <input id="item-input" type="text" placeholder="Add an item…" autocomplete="off" />
+      <button id="add-btn" aria-label="Add item">+</button>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
