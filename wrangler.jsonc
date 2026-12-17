@@ -5,7 +5,7 @@
   // only the files inside "public" go online
   "assets": { "directory": "./public" },
   // only addresses starting with /manduslist; the rest of the site is left alone
-  "routes": [{ "pattern": "*driesvs.be/manduslist*", "zone_name": "driesvs.be" }],
+  "routes": [{ "pattern": "driesvs.be/manduslist*", "zone_name": "driesvs.be" }],
   // spare test address: manduslist.<your account>.workers.dev/manduslist/
   "workers_dev": true,
   "preview_urls": false
